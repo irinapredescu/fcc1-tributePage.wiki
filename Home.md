@@ -1,1 +1,0 @@
-Welcome to the fcc1-tributePage wiki!
